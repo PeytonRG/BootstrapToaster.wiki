@@ -1,3 +1,10 @@
+## Contents
+* [Theming](#theming-heads-up-lights-out)
+* [Placement](#placement-serving-up-toast-coast-to-coast)
+* [Timers](#timers-too-much-time-on-my-hands)
+* [Maximum Toast Count](#maximum-toast-count-complexity-reducers-vs-information-producers)
+* [Accessibility](#accessibility-built-in-out-of-the-box)
+
 ## Theming: Heads Up, Lights Out
 Built-in support for both light and dark themes. By default, the user's operating system preference will determine the theme, but this can be overridden. In an unsupported browser/OS combo, Bootstrap's default 'light' theme will take over.
 
