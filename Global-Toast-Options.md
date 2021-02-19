@@ -9,7 +9,7 @@ While the status icons and timeouts are configurable per-toast, the other config
  * [Configuration Shorthand](#configuration-shorthand)
 
 # Light/Dark Theme Overrides
-As mentioned in the prior section on [theming](#theming), in supported browsers and operating systems the default behavior for toasts is to automatically choose a theme based on the user's preference at the OS level. However, there may be times where you want to force one theme or the other. In that case, the `Toast.setTheme()` function is for you! Here's how it works:
+As mentioned in the prior section on [theming](https://github.com/PeytonRG/BootstrapToaster/wiki/Feature-Overview#theming-heads-up-lights-out), in supported browsers and operating systems the default behavior for toasts is to automatically choose a theme based on the user's preference at the OS level. However, there may be times where you want to force one theme or the other. In that case, the `Toast.setTheme()` function is for you! Here's how it works:
 ```JavaScript
 Toast.setTheme(TOAST_THEME.LIGHT);
 // or
@@ -54,7 +54,7 @@ Toast.enableTimers(false);
 The lone `enabled` parameter simply accepts a boolean value, and defaults to `true`.
 
 # Configuration Shorthand
-Suppose you would like to configure multiple global toast options at once. We have just the function for you! The `Toast.configure()` function exists as a quick shorthand to call each of the above config functions with a single call.
+Suppose you would like to configure multiple global toast options at once. The `Toast.configure()` function exists as a quick shorthand to call each of the above config functions with a single call.
 For example,
 ```JavaScript
 Toast.configure(5, TOAST_PLACEMENT.BOTTOM_RIGHT, TOAST_THEME.DARK, false);
