@@ -24,15 +24,15 @@ npm i bootstrap-toaster
 
 ## Dependencies
 ### Version 5.x
-1. Bootstrap (>= 5.0.0-beta2), for the toasts themselves
+1. Bootstrap 5 (>= 5.0.0-beta2), for the toasts themselves
 1. Bootstrap Icons (>= 1.3.0), for the toast status icons
 ### Version 4.x
 1. jQuery (1.9.1 - 3.x), for Bootstrap's own functions to create a toast
-1. Bootstrap (>= 4.2.1), for the toasts themselves
+1. Bootstrap 4 (>= 4.2.1), for the toasts themselves
 1. Bootstrap Icons (>= 1.3.0), for the toast status icons
 
 # Minimal Required Setup
-Bootstrap Toaster will take care of its own setup work, unless you choose to customize it, covered later on. When the script loads, it will insert a fixed-position container into the DOM that will house all of your toasts when they appear, so you can get to generating toasts in a snap!
+Bootstrap Toaster will take care of its own setup work. When the script loads, it will insert a fixed-position container into the DOM that will house all of your toasts when they appear, so you can get to generating toasts in a snap!
 
 All it takes to generate one is a call to `Toast.create()`, like so:
 ```JavaScript
@@ -71,4 +71,4 @@ There are 4 built-in options for toast status in the call to `Toast.create()`, n
 * `TOAST_STATUS.WARNING`
 * `TOAST_STATUS.INFO`
 
-As mentioned in the [accessibility](#accessibility) section, the status is important for correctly setting up ARIA attributes for the toast, but it also determines the toast's status icon.
+As mentioned in the [accessibility](https://github.com/PeytonRG/BootstrapToaster/wiki/Feature-Overview#accessibility-built-in-out-of-the-box) section, the status is important for correctly setting up ARIA attributes for the toast, but it also determines the toast's status icon.
