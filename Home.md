@@ -3,8 +3,6 @@ Welcome to the wiki! Here you can find official documentation for Bootstrap Toas
 # Release Notes
 Full release notes can be found on the [Releases](https://github.com/PeytonRG/BootstrapToaster/releases) page of the repo, but a summary of breaking changes in each version is below.
 
-# Breaking Changes
-
 ## Breaking Changes in 5.0.0
 1. As of 5.0.0 this package targets Bootstrap 5 rather than 4.
     - If updating from 4.x, assuming your website is using Bootstrap 5, there are no breaking changes.
