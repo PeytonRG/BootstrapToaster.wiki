@@ -15,7 +15,7 @@ Full release notes can be found on the [Releases](https://github.com/PeytonRG/Bo
     - If updating from 3.x, all breaking changes of 4.x will apply here as well.
 
 ## Breaking Changes in 4.0.0
-#### This version is designed to back-port improvements made from version 5.0.0 to Bootstrap 4. As such, its features code improvements from that version while maintaining full compatibility with Bootstrap 4. Unlike previous versions, 4 and 5 will both be maintained as current releases.
+This version is designed to back-port improvements made from version 5.0.0 to Bootstrap 4. As such, its features code improvements from that version while maintaining full compatibility with Bootstrap 4. Unlike previous versions, 4 and 5 will both be maintained as current releases.
 1. To better align with Bootstrap's documentation, all references to "position" have been renamed to placement, so a find and replace will be necessary for the following:
    - `TOAST_POSITION` -> `TOAST_PLACEMENT`
    - `Toast.setPosition` -> `Toast.setPlacement`
