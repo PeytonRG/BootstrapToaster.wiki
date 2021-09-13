@@ -1,3 +1,4 @@
+# Note: This page has not yet been updated to reflect changes in version 5.1.0. It will be updated following the release of 4.1.0. Until then, to see examples of new method signatures, refer to [the demo page](bootstraptoaster.peytongasink.dev).
 # Contents
  * [Getting Started](#getting-started)
  * [Dependencies](#dependencies)
