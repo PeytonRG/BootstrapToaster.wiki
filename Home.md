@@ -3,6 +3,12 @@ Welcome to the wiki! Here you can find official documentation for Bootstrap Toas
 # Release Notes
 Full release notes can be found on the [Releases](https://github.com/PeytonRG/BootstrapToaster/releases) page of the repo, but a summary of breaking changes in each version is below.
 
+## Breaking Changes in 5.1.0
+1. There are new interfaces and enums available in the TypeScript code, which are now used as the parameters to the configure, create, setPlacement, setTheme, enableTimers.
+    - For regular JavaScript users, simply pass in an object with the same properties as the new interfaces. Once compiled, the enums behave identically to prior versions, so no issues should arise there.
+    - To upgrade, either use the interfaces/objects, or use the new temporary shims, oldConfigure, oldCreate, and oldEnableTimers, which have the same signatures as in previous releases. Unfortunately, JavaScript has no concept of method overloads, so this isn't entirely painless.
+        - These shims will all be removed in a future version.
+
 ## Breaking Changes in 5.0.0
 1. As of 5.0.0 this package targets Bootstrap 5 rather than 4.
     - If updating from 4.x, assuming your website is using Bootstrap 5, there are no breaking changes.
